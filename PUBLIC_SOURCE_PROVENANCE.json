@@ -127,9 +127,9 @@
     {
       "path": "README.md",
       "source_sha256": "318732b64a5640c6ce4cccdcbbfe2ded7b223f67c63f1997fecbff1122bd8d70",
-      "public_sha256": "64db67704c032d89c0fddbad10c1dc9dc74ec76308bb58e4f4dc4f49d2c0b014",
+      "public_sha256": "e090b4943341bc7d30a573a2a21cf68fec4e973761a485eda416584fcdaab2c6",
       "source_bytes": 8449,
-      "public_bytes": 4244,
+      "public_bytes": 21420,
       "rules": {
         "root_readme_replaced_for_review_copy": 1
       },
@@ -4001,12 +4001,12 @@
     },
     {
       "path": "docs/COLLECTION_AND_OPERATIONS.md",
-      "sha256": "6a3bcb38a31503e2d30d8aa9b929310173fbe6182b5f74dec233f6574919c28e",
+      "sha256": "566f254466f2ee27be5135c4a53c2d013dfae66058dd967c46a7d245187c1337",
       "kind": "New review documentation; original implementation is linked, not rewritten."
     },
     {
       "path": "docs/CI_CD.md",
-      "sha256": "5fa619a32d6a79a03f60d90b5482ba40c5a677b935ff99c1b2e29d184f8e1a85",
+      "sha256": "566201183b27731ca57a0a54ec43da4bc1dc725a3cc0233e0a2f7108c21c43f9",
       "kind": "New review documentation; original implementation is linked, not rewritten."
     },
     {
